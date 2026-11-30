@@ -53,7 +53,7 @@
    ],
    [
     "Gaffer",
-    "Côme Naulleau"
+    "Kallamon Bouvier"
    ],
    [
     "Client Renault",
@@ -192,7 +192,7 @@
     "b": 1,
     "sub": [
      "Gros plans à penser avec Antoine Vié (assistant caméra) : optique, distance mini",
-     "Reflets sur les vitres (lunette arrière de la Twingo, pictogramme du Trafic) et lumière rasante sur les reliefs : à voir avec Côme Naulleau (gaffer)"
+     "Reflets sur les vitres (lunette arrière de la Twingo, pictogramme du Trafic) et lumière rasante sur les reliefs : à voir avec Kallamon Bouvier (gaffer)"
     ],
     "img": "",
     "imgNote": "",
@@ -855,7 +855,7 @@
    "name": "Lumière",
    "known": [
     {
-     "t": "Côme Naulleau, gaffer",
+     "t": "Kallamon Bouvier, gaffer",
      "sub": "",
      "w": 0,
      "g": "conf"
@@ -1055,7 +1055,7 @@
   },
   {
    "role": "Gaffer",
-   "name": "Côme Naulleau"
+   "name": "Kallamon Bouvier"
   },
   {
    "role": "Client Renault",
