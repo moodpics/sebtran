@@ -68,6 +68,21 @@
  "brief": {
   "items": [
    {
+    "t": "Film vidéo activation : Concept 2 « Not just a detail », 2 min 10 (script et storyboard Spoa × Renault)",
+    "b": 1,
+    "sub": [
+     "Un seul incarnant, face caméra, dans le décor Renault : il présente les easter eggs comme un guide un peu décalé",
+     "Mécanique répétée pour chaque détail, en trois temps : 1. la situation (une posture ou une scène inattendue), 2. le reveal (un cadrage ou un mouvement de caméra qui dévoile le détail), 3. l'anecdote (une histoire racontée face caméra, avec humour et complicité)",
+     "Chaque tableau a sa propre identité visuelle, avec des transitions graphiques qui rendent l'ensemble fluide et rythmé",
+     "Durée : 2 min 10, dans la fourchette du brief (2 à 3 min), plus la version 9:16 de 15 s"
+    ],
+    "img": "refs/storyboard-concept2.jpg",
+    "imgNote": "Storyboard du Concept 2 (clique pour agrandir). 8 vignettes pour 10 séquences : Twingo, Trafic et rivet R4 ne sont pas dessinés",
+    "id": "rn20",
+    "to": [],
+    "big": true
+   },
+   {
     "t": "Intention : une vidéo enthousiaste, fun, décalée, très fraîche, façon backstage, qui fait découvrir des détails méconnus des autos",
     "b": 1,
     "sub": [
@@ -186,21 +201,6 @@
      "cam",
      "lum"
     ]
-   },
-   {
-    "t": "Film vidéo activation : Concept 2 « Not just a detail », 2 min 10 (script et storyboard Spoa × Renault)",
-    "b": 1,
-    "sub": [
-     "Un seul incarnant, face caméra, dans le décor Renault : il présente les easter eggs comme un guide un peu décalé",
-     "Mécanique répétée pour chaque détail, en trois temps : 1. la situation (une posture ou une scène inattendue), 2. le reveal (un cadrage ou un mouvement de caméra qui dévoile le détail), 3. l'anecdote (une histoire racontée face caméra, avec humour et complicité)",
-     "Chaque tableau a sa propre identité visuelle, avec des transitions graphiques qui rendent l'ensemble fluide et rythmé",
-     "Durée : 2 min 10, dans la fourchette du brief (2 à 3 min), plus la version 9:16 de 15 s"
-    ],
-    "img": "refs/storyboard-concept2.jpg",
-    "imgNote": "Storyboard du Concept 2 (clique pour agrandir). 8 vignettes pour 10 séquences : Twingo, Trafic et rivet R4 ne sont pas dessinés",
-    "id": "rn20",
-    "to": [],
-    "big": true
    },
    {
     "t": "Déroulé minuté du film (script du Concept 2)",
