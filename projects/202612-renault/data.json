@@ -1,7 +1,16 @@
 {
  "v": 1,
- "updated": "2026-11-27T15:52:52.000Z",
+ "updated": "2026-11-30T15:49:16.000Z",
  "log": [
+  {
+   "at": "2026-11-30T15:49:16.000Z",
+   "src": "Seb",
+   "d": [
+    "cam"
+   ],
+   "kind": "ajout",
+   "text": "Matériel pressenti caméra : Ronin 4D, Flex, perche MOVCAM FlexPro, Simera-C"
+  },
   {
    "at": "2026-11-27T15:52:52.000Z",
    "src": "Script et storyboard Spoa × Renault, Concept 2 « Not just a detail » (captures des diapos 4, 6 à 11)",
@@ -784,7 +793,40 @@
      ]
     }
    ],
-   "todo": [],
+   "todo": [
+    {
+     "t": "Caméra",
+     "done": 0,
+     "lines": [
+      "DJI Ronin 4D ×1 (6K ou 8K : à confirmer)",
+      "Ronin 4D Flex (tête déportée, câble de 2 m) ×1"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "Matériel pressenti · à valider"
+    },
+    {
+     "t": "Support",
+     "done": 0,
+     "lines": [
+      "Perche télescopique MOVCAM FlexPro ×1"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "Matériel pressenti · à valider"
+    },
+    {
+     "t": "Optiques",
+     "done": 0,
+     "lines": [
+      "Thypoch Simera-C T1.5 : 21, 28, 35, 50, 75 mm ×1 série",
+      "16 mm (T1.9) et 100 mm de la série : à voir"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "Matériel pressenti · à valider"
+    }
+   ],
    "refs": [],
    "notes": "",
    "open": [
@@ -847,6 +889,17 @@
      "c": [
       "r4"
      ]
+    },
+    {
+     "id": "q-cam6",
+     "t": "Simera-C sur Ronin 4D : monture, mise au point et macros",
+     "pb": "Les Simera-C n'ont pas de contacts électroniques : la mise au point est manuelle, avec un adaptateur de monture pour le Ronin 4D. Les détails minuscules (rivet, tirette, feu du Trafic) demandent une distance mini courte, que la série n'est pas faite pour tenir seule.",
+     "ch": "Un jeu d'optiques qui couvre le recul large et les gros plans de détails",
+     "sol": [
+      "Vérifier la monture, l'adaptateur et le moteur de point pour le Ronin 4D",
+      "Prévoir une optique macro en complément, ou tester la distance mini des Simera-C avant le tournage"
+     ],
+     "c": []
     }
    ]
   },
