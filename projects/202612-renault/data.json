@@ -53,6 +53,15 @@
    ],
    "kind": "correction",
    "text": "Baie vitrée fermable par un grand rideau blanc : plus de lumière du jour. Cycloïdes tout autour qui éclairent le toit : lumière blanche étale, base principale. Retiré : lumière naturelle, soleil couché, tournage de nuit, aucune lumière dédiée"
+  },
+  {
+   "at": "2026-12-01T17:00:00.000Z",
+   "src": "Demande de Seb",
+   "d": [
+    "cam"
+   ],
+   "kind": "ajout",
+   "text": "Support caméra : petit slider, bazooka, tête O'Connor 1030 ajoutés au matériel pressenti"
   }
  ],
  "shootDate": "2026-12-07",
@@ -833,7 +842,10 @@
      "t": "Support",
      "done": 0,
      "lines": [
-      "Perche télescopique MOVCAM FlexPro ×1"
+      "Perche télescopique MOVCAM FlexPro ×1",
+      "Petit slider ×1",
+      "Bazooka ×1",
+      "Tête O'Connor 1030 ×1"
      ],
      "fix": [],
      "ctl": [],
