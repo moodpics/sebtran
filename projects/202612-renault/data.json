@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-01T17:00:00.000Z",
+ "updated": "2026-12-01T17:30:00.000Z",
  "log": [
   {
    "at": "2026-11-30T15:49:16.000Z",
@@ -62,6 +62,15 @@
    ],
    "kind": "ajout",
    "text": "Support caméra : petit slider, bazooka, tête O'Connor 1030 ajoutés au matériel pressenti"
+  },
+  {
+   "at": "2026-12-01T17:30:00.000Z",
+   "src": "Demande de Seb",
+   "d": [
+    "cam"
+   ],
+   "kind": "ajout",
+   "text": "Optique macro type DZO ajoutée au matériel pressenti, à réfléchir"
   }
  ],
  "shootDate": "2026-12-07",
@@ -856,7 +865,8 @@
      "done": 0,
      "lines": [
       "Thypoch Simera-C T1.5 : 21, 28, 35, 50, 75 mm ×1 série",
-      "16 mm (T1.9) et 100 mm de la série : à voir"
+      "16 mm (T1.9) et 100 mm de la série : à voir",
+      "Optique macro type DZO : à réfléchir"
      ],
      "fix": [],
      "ctl": [],
@@ -936,6 +946,23 @@
       "Prévoir une optique macro en complément, ou tester la distance mini des Simera-C avant le tournage"
      ],
      "c": []
+    },
+    {
+     "id": "q-cam7",
+     "t": "Optique macro type DZO : laquelle, et est-elle utile ?",
+     "pb": "Gros plans très serrés au script et au brief (rivet R4, lettrage perforé R8, inscription du repose-pieds Turbo, pictogramme Trafic). Les Simera-C ne descendent pas assez près pour du vrai macro, et la monture et le poids sur Ronin 4D restent à vérifier.",
+     "ch": "Des détails minuscules lisibles, sans changer d'optique ni de caméra à chaque voiture",
+     "sol": [
+      "Choisir une macro de la gamme DZO selon sa focale, son rapport de reproduction et sa monture (à vérifier, avec Antoine Vié)",
+      "Vérifier monture, poids et équilibrage sur Ronin 4D, et compatibilité avec le Flex",
+      "Alternative : bague ou bonnette macro sur les Simera-C, ou loupe en location le jour même"
+     ],
+     "c": [
+      "r4",
+      "r8",
+      "turbo",
+      "trafic"
+     ]
     }
    ]
   },
