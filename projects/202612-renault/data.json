@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-01T15:00:00.000Z",
+ "updated": "2026-12-01T17:00:00.000Z",
  "log": [
   {
    "at": "2026-11-30T15:49:16.000Z",
@@ -42,6 +42,17 @@
    ],
    "kind": "ajout",
    "text": "Liste du gaffer intégrée : sources LED, alim, DMX, cadres et toiles, conso en Lumière ; pieds, grip, déports et machinerie en Machinerie"
+  },
+  {
+   "at": "2026-12-01T17:00:00.000Z",
+   "src": "Repérage de Seb (salle CPV)",
+   "d": [
+    "cam",
+    "lum",
+    "mach"
+   ],
+   "kind": "correction",
+   "text": "Baie vitrée fermable par un grand rideau blanc : plus de lumière du jour. Cycloïdes tout autour qui éclairent le toit : lumière blanche étale, base principale. Retiré : lumière naturelle, soleil couché, tournage de nuit, aucune lumière dédiée"
   }
  ],
  "shootDate": "2026-12-07",
@@ -81,7 +92,7 @@
   ],
   "base": {
    "t": "Base commune : salle CPV, huit voitures",
-   "p": "Salle CPV (B-rolls + vidéo activation) : grand volume sans lumière dédiée, avec une baie vitrée sur l'extérieur. Les huit voitures sont mises en place à 9h00 puis tournent entre les deux postes vidéo par tranches de 30 min. La photo se tourne en parallèle dans une autre salle, avec les mêmes voitures."
+   "p": "Salle CPV (B-rolls + vidéo activation) : grand volume dont la baie vitrée se ferme d'un grand rideau blanc, avec des cycloïdes tout autour qui éclairent le toit : une lumière blanche étale, la même toute la journée. Les huit voitures sont mises en place à 9h00 puis tournent entre les deux postes vidéo par tranches de 30 min. La photo se tourne en parallèle dans une autre salle, avec les mêmes voitures."
   }
  },
  "brief": {
@@ -178,11 +189,14 @@
     "to": []
    },
    {
-    "t": "Salle CPV : aucune lumière dédiée ni commandable, mais une baie vitrée sur l'extérieur",
+    "t": "Salle CPV : lumière de base fournie par la salle (cycloïdes sur le toit), baie vitrée fermée par un grand rideau blanc",
     "b": 1,
     "sub": [
-     "La lumière naturelle va varier de 9h à 17h30. En décembre à Paris, le soleil se couche vers 16h50 (à vérifier) : les derniers créneaux se tourneront de nuit",
-     "Raccord de lumière entre les 8 voitures et les deux postes vidéo à anticiper : lumière à apporter ?"
+     "Repérage de Seb : tout le côté baie vitrée se ferme d'un grand rideau blanc, donc plus de dépendance à la lumière du jour",
+     "Des cycloïdes font le tour de la pièce et éclairent le toit : une grande lumière blanche étale, qui sera la base principale de lumière",
+     "Même lumière de 9h à 17h30, donc raccord facile entre les 8 voitures et les deux postes vidéo, plans larges compris",
+     "À mesurer sur place : température de couleur, IRC, scintillement caméra, niveau, et si les cycloïdes se règlent (allumer, éteindre, intensité)",
+     "Lumière à apporter : plutôt pour sculpter (reliefs, lumière rasante, négatifs) que pour raccorder"
     ],
     "img": "refs/plan-implantation-cpv.jpg",
     "imgNote": "Plan d'implantation CPV, mise en place à 9h00",
@@ -249,7 +263,7 @@
      "Chute du fond blanc avec logo : rideau réel ou effet en post ? Le script ne le dit pas (le storyboard dessine un grand rideau blanc)",
      "Reculs de caméra : depuis un très gros plan (baguette) et rapide sur révélation (accroche). La même prise doit aller du détail au plan large",
      "Mouvement circulaire autour de la roue de la R5, avec arrêt précis sur le 5 à cinq heures",
-     "Mise au point qui bascule à travers une vitre (4L + R4) : reflets de la baie vitrée à contrôler",
+     "Mise au point qui bascule à travers une vitre (4L + R4) : reflets du toit blanc éclairé et du rideau à contrôler",
      "Accessoires et costume : baguette, ordinateur portable, jumelles, montre, loupe, petite lampe, look années 90 pour la Twingo. Qui les apporte ? À confirmer avec la prod",
      "Effets qui semblent relever de la post : sound design de course (Turbo), effet VHS (Twingo), transitions graphiques entre tableaux. À confirmer avec le réal",
      "R8 Gordini et Niagara n'ont aucune séquence dans le script, alors que chacune a un créneau vidéo activation dans le plan de rotation. Leurs détails serviraient peut-être au montage de conclusion",
@@ -337,7 +351,7 @@
    "lum": [
     "Reflets sur la lunette arrière : à maîtriser pour lire le dessin",
     "Lumière rasante pour le relief de l'alphabet du pavillon",
-    "Créneau vidéo activation de 15h30 à 16h30 : le jour baisse vers 16h50, raccord avec le reste du film à anticiper"
+    "Créneau vidéo activation de 15h30 à 16h30 : même lumière de salle que le reste de la journée, raccord facile avec le film"
    ],
    "cam": [
     "Gros plans (alphabet, tirette, hayon) + plan contextuel (lunette arrière)",
@@ -390,7 +404,7 @@
    "lum": [
     "Lumière rasante sur le rivet pour lire l'inscription et la couture",
     "Silhouettes de la custode : contraste à garder lisible",
-    "Scène 4L + R4 : reflets de la baie vitrée sur le verre à maîtriser, avec un visage lisible derrière",
+    "Scène 4L + R4 : reflets du toit blanc éclairé et du rideau sur le verre à maîtriser, avec un visage lisible derrière",
     "Scène rivet : la petite lampe tenue par l'incarnant est dans le plan, à intégrer à la lumière"
    ],
    "cam": [
@@ -511,9 +525,9 @@
     }
    ],
    "lum": [
-    "Toit Solarbay : la silhouette n'existe que contre le ciel ou une source derrière : à anticiper",
+    "Toit Solarbay : la silhouette n'existe que contre une surface claire ou une source derrière. Le toit blanc éclairé de la salle peut jouer ce rôle : à tester",
     "« A » lumineux : le battement de cœur se déclenche à l'ouverture des portes, donc pas d'éclairage fort dans l'habitacle",
-    "Scène du film : plan vers le toit, avec ciel ou source lumineuse derrière la silhouette d'avion, et un visage lisible à l'intérieur"
+    "Scène du film : plan vers le toit, avec le toit blanc de la salle ou une source derrière la silhouette d'avion, et un visage lisible à l'intérieur"
    ],
    "cam": [
     "Battement de cœur : plan à tourner en continu pour attraper l'animation",
@@ -736,12 +750,12 @@
    {
     "src": "refs/salle-cpv-1.jpg",
     "alt": "Salle CPV",
-    "cap": "Salle CPV : pas de dispositif lumière spécifique ni commandable"
+    "cap": "Salle CPV · repérage de Seb : cycloïdes tout autour de la pièce qui éclairent le toit, lumière blanche étale (base de lumière)"
    },
    {
     "src": "refs/salle-cpv-2.jpg",
     "alt": "Salle CPV, baie vitrée",
-    "cap": "Salle CPV : baie vitrée sur l'extérieur, lumière naturelle"
+    "cap": "Salle CPV, baie vitrée · se ferme d'un grand rideau blanc (repérage de Seb), plus de dépendance à la lumière du jour"
    },
    {
     "src": "refs/plan-implantation-cpv.jpg",
@@ -894,7 +908,7 @@
      "ch": "Un point précis, répétable, sur une inscription fine",
      "sol": [
       "Suiveur de point sans fil pour Antoine, avec repères sur l'inscription",
-      "Polarisant et drapeaux noirs pour les reflets de la baie vitrée"
+      "Polarisant et drapeaux noirs pour les reflets du toit blanc éclairé et du rideau"
      ],
      "c": [
       "r4"
@@ -924,7 +938,13 @@
      "g": "conf"
     },
     {
-     "t": "Salle CPV : aucune lumière dédiée ni commandable. Baie vitrée sur l'extérieur, qui laisse entrer la lumière naturelle",
+     "t": "Salle CPV : cycloïdes tout autour de la pièce qui éclairent le toit, grande lumière blanche étale, base principale de lumière",
+     "sub": "",
+     "w": 0,
+     "g": "conf"
+    },
+    {
+     "t": "Baie vitrée fermée par un grand rideau blanc : plus de lumière du jour, lumière constante de 9h à 17h30",
      "sub": "",
      "w": 0,
      "g": "conf"
@@ -1048,23 +1068,36 @@
    "open": [
     {
      "id": "q-lum1",
-     "t": "Salle CPV : lumière naturelle de 9h à 17h30",
-     "pb": "En décembre à Paris, le soleil se couche vers 16h50 (à vérifier). Les derniers créneaux (Niagara, Twingo, R4, R5) tombent à la nuit.",
-     "ch": "Raccord de lumière entre les 8 voitures, du matin à la nuit",
+     "t": "Cycloïdes de la salle : couleur, niveau et réglage à mesurer",
+     "pb": "Elles éclairent le toit et donnent la base de lumière. On ne sait pas encore leur température de couleur, leur IRC, leur scintillement à la caméra, leur niveau, ni si elles se commandent.",
+     "ch": "Savoir si on garde cette base telle quelle, ou si on la complète ou la coupe selon les plans",
      "sol": [
-      "Apporter de la lumière en CPV pour ne pas dépendre de la baie vitrée",
-      "Ordre des voitures à revoir pour mettre les plus délicates à la lumière du jour"
+      "Mesure sur place : température de couleur, IRC, scintillement caméra (cadence), niveau à hauteur de voiture",
+      "Demander à la prod ou au lieu si les cycloïdes se règlent (allumer, éteindre, intensité, par zones)",
+      "Prévoir des sources de même couleur que les cycloïdes pour compléter"
      ],
      "c": []
     },
     {
      "id": "q-lum2",
-     "t": "Plans larges avec plusieurs voitures : lumière de toute la salle",
-     "pb": "L'ouverture et la conclusion montrent le lieu et plusieurs véhicules, alors que la salle n'a aucune lumière dédiée et que le jour change de 9h à 17h30.",
-     "ch": "Une lumière cohérente sur un grand plan large, à l'heure où les voitures seront réunies",
+     "t": "Plans larges avec plusieurs voitures : garder du relief dans une lumière étale",
+     "pb": "L'ouverture et la conclusion montrent le lieu et plusieurs véhicules. Le raccord est assuré par la salle, mais une lumière blanche venue du toit aplatit les volumes.",
+     "ch": "Un grand plan large lisible, avec de la forme sur les voitures et sur l'incarnant",
      "sol": [
-      "Tourner ces plans larges à l'heure où la lumière du jour est la plus stable (à confirmer sur place)",
-      "Compléter avec des sources sur pied haut ou en hauteur, si la hauteur sous plafond le permet (à vérifier)"
+      "Garder les cycloïdes comme base et ajouter du contraste par des sources latérales et des négatifs",
+      "Relever la hauteur sous plafond pour savoir où poser le matériel (à vérifier)"
+     ],
+     "c": []
+    },
+    {
+     "id": "q-lum3",
+     "t": "Lumière étale venue du toit : reflets sur pavillons, capots et vitres",
+     "pb": "Une grande source blanche au-dessus se reflète sur les surfaces horizontales et les vitres, et réduit le relief des détails (lettrage, rivet, alphabet).",
+     "ch": "Des reflets propres et des détails qui se lisent",
+     "sol": [
+      "Négatifs au-dessus des vitres et capots (floppies noirs, drapeaux, déjà dans la liste du gaffer)",
+      "Polarisant sur l'optique",
+      "Sources latérales basses et douces (tubes, cadres) pour dessiner les lignes et la lumière rasante"
      ],
      "c": []
     }
@@ -1184,7 +1217,7 @@
      "ch": "Un créneau dédié, voitures regroupées, sans bloquer l'autre poste ni la photo",
      "sol": [
       "Utiliser la mise en place de 9h00, avant le premier créneau, si la prod l'accepte",
-      "Utiliser la fin de journée, quand toutes les voitures sont en salle CPV, mais la lumière du jour a disparu"
+      "Utiliser la fin de journée, quand toutes les voitures sont en salle CPV (la lumière de la salle ne change pas)"
      ],
      "c": []
     },
@@ -1195,7 +1228,8 @@
      "ch": "Une chute fiable, en une prise, sans risque pour les voitures",
      "sol": [
       "Grande toile blanche retenue en hauteur, avec déclenchement à distance (à chiffrer avec la prod)",
-      "Effet en post à partir de deux plans (fond blanc, puis salle), moins risqué avec les voitures en place"
+      "Effet en post à partir de deux plans (fond blanc, puis salle), moins risqué avec les voitures en place",
+      "Un grand rideau blanc existe déjà sur la baie vitrée : voir s'il peut servir de fond ou être imité (à vérifier sur place)"
      ],
      "c": []
     },
