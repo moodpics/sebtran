@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-01T17:30:00.000Z",
+ "updated": "2026-12-01T17:40:00.000Z",
  "log": [
   {
    "at": "2026-11-30T15:49:16.000Z",
@@ -71,6 +71,15 @@
    ],
    "kind": "ajout",
    "text": "Optique macro type DZO ajoutée au matériel pressenti, à réfléchir"
+  },
+  {
+   "at": "2026-12-01T17:40:00.000Z",
+   "src": "Demande de Seb",
+   "d": [
+    "cam"
+   ],
+   "kind": "ajout",
+   "text": "Macro DZO précisé (vrai macro) et dioptries ajoutées"
   }
  ],
  "shootDate": "2026-12-07",
@@ -866,7 +875,8 @@
      "lines": [
       "Thypoch Simera-C T1.5 : 21, 28, 35, 50, 75 mm ×1 série",
       "16 mm (T1.9) et 100 mm de la série : à voir",
-      "Optique macro type DZO : à réfléchir"
+      "Optique macro (vrai macro, pas un simple zoom) type DZO : à réfléchir",
+      "Dioptries (bonnettes macro, filtres de gros plan) ×1 jeu : à prévoir"
      ],
      "fix": [],
      "ctl": [],
@@ -949,13 +959,14 @@
     },
     {
      "id": "q-cam7",
-     "t": "Optique macro type DZO : laquelle, et est-elle utile ?",
-     "pb": "Gros plans très serrés au script et au brief (rivet R4, lettrage perforé R8, inscription du repose-pieds Turbo, pictogramme Trafic). Les Simera-C ne descendent pas assez près pour du vrai macro, et la monture et le poids sur Ronin 4D restent à vérifier.",
+     "t": "Optique macro type DZO et dioptries : laquelle, et est-ce utile ?",
+     "pb": "Ce que Seb cherche : du vrai macro (rapport de reproduction proche de 1:1), pas une simple optique qui focalise près. Gros plans très serrés au script et au brief : rivet R4, lettrage perforé R8, inscription du repose-pieds Turbo, pictogramme Trafic. Les Simera-C ne descendent probablement pas assez près (distance mini à vérifier). Monture et poids sur Ronin 4D à vérifier.",
      "ch": "Des détails minuscules lisibles, sans changer d'optique ni de caméra à chaque voiture",
      "sol": [
       "Choisir une macro de la gamme DZO selon sa focale, son rapport de reproduction et sa monture (à vérifier, avec Antoine Vié)",
-      "Vérifier monture, poids et équilibrage sur Ronin 4D, et compatibilité avec le Flex",
-      "Alternative : bague ou bonnette macro sur les Simera-C, ou loupe en location le jour même"
+      "Ajouter des dioptries (bonnettes macro) pour les Simera-C : un jeu de plusieurs forces, avec des diamètres adaptés à l'avant des optiques",
+      "Vérifier monture, poids et équilibrage sur Ronin 4D, avec ou sans le Flex",
+      "Tester le piqué et la perte de lumière des dioptries avant le tournage"
      ],
      "c": [
       "r4",
