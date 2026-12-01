@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-30T15:49:16.000Z",
+ "updated": "2026-12-01T15:00:00.000Z",
  "log": [
   {
    "at": "2026-11-30T15:49:16.000Z",
@@ -32,6 +32,16 @@
    ],
    "kind": "ajout",
    "text": "Brief Renault ajouté : contexte, intention, 8 voitures et leurs clins d'œil, salle CPV, plan de rotation. Page centrée sur la vidéo : la photo tourne en parallèle, hors périmètre"
+  },
+  {
+   "at": "2026-12-01T15:00:00.000Z",
+   "src": "Liste lumière V1 · Kallamon Bouvier (gaffer)",
+   "d": [
+    "lum",
+    "mach"
+   ],
+   "kind": "ajout",
+   "text": "Liste du gaffer intégrée : sources LED, alim, DMX, cadres et toiles, conso en Lumière ; pieds, grip, déports et machinerie en Machinerie"
   }
  ],
  "shootDate": "2026-12-07",
@@ -966,7 +976,73 @@
      ]
     }
    ],
-   "todo": [],
+   "todo": [
+    {
+     "t": "Sources LED",
+     "done": 0,
+     "lines": [
+      "Evoke 2400B ×3 (+ Lightdôme 150 ×1)",
+      "Vortex 8 ×2 (+ Chimera Loover ×2, Octa 5' ×1)",
+      "Tubes Helios ×4 (+ Caligri Helios ×1, Loover Helios ×2)",
+      "Tubes Titans ×4 (+ Caligri Titans ×1, Loover Titans ×2)",
+      "DMG SL1 Mix ×1 (+ Chimera Loover)",
+      "DMG Dash ×1 (+ dot)",
+      "Evoke 900C ×1 (+ Fresnel, + 1 Spotlight)"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "À louer · liste du gaffer (V1)"
+    },
+    {
+     "t": "Alimentation",
+     "done": 0,
+     "lines": [
+      "Prolongs 16A 10 m ×30",
+      "Boîtes M4 ×10"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "À louer · liste du gaffer (V1)"
+    },
+    {
+     "t": "DMX",
+     "done": 0,
+     "lines": [
+      "Câbles DMX 10 m ×5",
+      "Récepteur DMX (RX) ×1"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "À louer · liste du gaffer (V1)"
+    },
+    {
+     "t": "Cadres, drapeaux et toiles",
+     "done": 0,
+     "lines": [
+      "Floppy muslin unbleached ×1",
+      "Floppy noir ×4",
+      "Kit drapeaux ×1",
+      "Cutter 160 ×2",
+      "Cadres 120 white diff (ou nus + feuilles conso) ×5",
+      "Cadre 20×20' (6×6 m) ×1 + 3 toiles : Ultrabounce, Full Silk, Demi Silk, Demi Grid Cloth (1 de chaque)",
+      "Cadre 12×12' (4×4 m) ×1 + 3 toiles : Ultrabounce, Full Silk, ½ Silk (1 de chaque)"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "À louer · liste du gaffer (V1)"
+    },
+    {
+     "t": "Consommables",
+     "done": 0,
+     "lines": [
+      "Plaques Dépron 3 mm grand format ×4",
+      "Feuilles conso white diff ×5 (216, 250, 251, 252, 253)"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "À louer · liste du gaffer (V1)"
+    }
+   ],
    "refs": [],
    "notes": "",
    "open": [
@@ -1030,7 +1106,56 @@
      ]
     }
    ],
-   "todo": [],
+   "todo": [
+    {
+     "t": "Pieds",
+     "done": 0,
+     "lines": [
+      "Super Windup pneumatiques ×4",
+      "Windup ×6",
+      "U126 roulettes ×2",
+      "Baby 10K roulettes ×5",
+      "Pieds 1000 ×8",
+      "C-stand ×3",
+      "Medium C-stand ×2",
+      "Baby 1000 ×2",
+      "Bases roulettes ×2"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "À louer · liste du gaffer (V1)"
+    },
+    {
+     "t": "Grip et déports",
+     "done": 0,
+     "lines": [
+      "Rotules ×10",
+      "Cyclones ×5",
+      "Bras Magique clampés ×2",
+      "Spigot 16-28 mm ×2",
+      "Déport cadre F100 ×4",
+      "Déport 1 m ×5",
+      "Déport 50 ×5"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "À louer · liste du gaffer (V1)"
+    },
+    {
+     "t": "Machinerie",
+     "done": 0,
+     "lines": [
+      "Gueuses ×15",
+      "Borniol 4×4 m ×2",
+      "Barre alu 4 m ×2",
+      "Big Ben ×2",
+      "Pinces machino ×10"
+     ],
+     "fix": [],
+     "ctl": [],
+     "grp": "À louer · liste du gaffer (V1)"
+    }
+   ],
    "refs": [],
    "notes": "",
    "open": [
